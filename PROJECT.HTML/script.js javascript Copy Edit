@@ -1,0 +1,4 @@
+// Reserved for future interactivity
+document.addEventListener('DOMContentLoaded', () => {
+  // Placeholder for extra JavaScript features
+});

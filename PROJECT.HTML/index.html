@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Refrigerator | Infinity Sparks</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body.animate {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e3f2fd, #fce4ec);
+      color: #1e293b;
+      animation: fadeInBody 1.2s ease-in-out;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    header {
+      background: linear-gradient(to right, #0f172a, #1e3a8a);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      animation: slideDown 1.2s ease-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #a5f3fc;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 20px 0 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #a5f3fc;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    nav ul li a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 3px;
+      background-color: #38bdf8;
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav ul li a:hover::after {
+      width: 100%;
+    }
+
+    nav ul li a:hover {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    section.animate-on-load {
+      animation: fadeInUp 1s ease-in-out both;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      transition: transform 0.4s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+    }
+
+    section h2 {
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .cta-buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .cta-buttons a {
+      text-decoration: none;
+      background-color: #1e3a8a;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+      box-shadow: 0 4px 10px rgba(30, 58, 138, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .cta-buttons a:hover {
+      background-color: #0f172a;
+      transform: scale(1.05);
+    }
+
+    footer.animate-on-load {
+      animation: slideUp 1s ease-in;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0f172a;
+      color: white;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    /* Animations */
+    @keyframes fadeInBody {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(60px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .cta-buttons a {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body class="animate">
+
+  <header class="animate-on-load">
+    <h1>Smart Refrigerator</h1>
+    <p>Smart Storage. Zero Wastage. Infinite Possibilities!</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="signup.html">Sign Up</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Welcome Section -->
+  <section class="animate-on-load">
+    <h2>Welcome to Your Smart Kitchen!</h2>
+    <p>
+      Our smart refrigerator tracks the expiry dates of your food items, alerts you before spoilage,
+      and recommends recipes using what you already have. Say goodbye to food waste and hello to convenience!
+    </p>
+    <div class="cta-buttons">
+      <a href="signup.html">Get Started</a>
+      <a href="dashboard.html">View Dashboard</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="animate-on-load">
+    <h2>Key Features</h2>
+    <p>
+      🧊 RFID/Barcode Scanning to track groceries<br>
+      🕒 Expiry Alerts to prevent spoilage<br>
+      🍽️ Smart Recipe Recommendations based on available ingredients<br>
+      📱 Mobile-Responsive Dashboard for remote access<br>
+      🔒 Secure Login and Personal Inventory
+    </p>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="animate-on-load">
+    <h2>Why Choose Our Smart Refrigerator?</h2>
+    <p>
+      🌍 Help reduce food wastage globally<br>
+      💸 Save money by utilizing food before expiry<br>
+      🧠 Make smart cooking decisions with AI assistance<br>
+      🛒 Never forget what's inside your fridge again<br>
+      🏠 Perfect for households, restaurants & retailers
+    </p>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="animate-on-load">
+    <h2>Ready to Revolutionize Your Kitchen?</h2>
+    <p>
+      Experience modern food management. Start your journey with the Smart Refrigerator now!
+    </p>
+    <div class="cta-buttons">
+      <a href="signup.html">Sign Up Now</a>
+      <a href="login.html">Already a User? Login</a>
+    </div>
+  </section>
+
+  <footer class="animate-on-load">
+    &copy; 2025 Smart Refrigerator | Team Infinite Sparks
+  </footer>
+
+  <script src="animation-control.js"></script>
+</body>
+</html>

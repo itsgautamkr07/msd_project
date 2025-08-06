@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Smart Fridge</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e3f2fd, #fce4ec);
+      color: #1e293b;
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #1e3a8a;
+      border-bottom: 2px solid #90caf9;
+      padding-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #e3f2fd;
+    }
+
+    .status-fresh {
+      color: green;
+      font-weight: bold;
+    }
+
+    .status-soon {
+      color: orange;
+      font-weight: bold;
+    }
+
+    .status-expired {
+      color: red;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+      margin-top: 20px;
+    }
+
+    ul li {
+      padding: 8px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Smart Fridge Dashboard</h1>
+    <p>Monitor food freshness & explore recipes instantly</p>
+  </header>
+
+  <section id="inventorySection">
+    <h2>Your Inventory</h2>
+    <!-- Inventory table will be injected here -->
+  </section>
+
+  <section id="recipeSection">
+    <h2>Suggested Recipes</h2>
+    <!-- Recipes will be injected here -->
+  </section>
+
+  <script src="mock-data.js"></script>
+</body>
+</html>
